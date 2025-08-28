@@ -1,0 +1,2 @@
+npm install firebase react-router-dom react-hook-form
+npm run dev
